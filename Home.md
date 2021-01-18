@@ -2,4 +2,4 @@
 * [Penguin Kun Wars](https://github.com/MrX-8B/MiSTer-Arcade-PenguinKunWars)
 * [DK3](https://github.com/gaz68/Arcade-DonkeyKong3_MiSTer_WIP)
 * [GnW](https://github.com/pcornier/GnW_MiSTer)
-* [GnW](https://github.com/pcornier/QBert_MiSTer)
+* [QBert](https://github.com/pcornier/QBert_MiSTer)
